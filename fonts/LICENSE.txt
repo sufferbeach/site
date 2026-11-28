@@ -1,0 +1,3 @@
+Шрифты Golos Text, Unbounded, Press Start 2P, JetBrains Mono — SIL Open Font License 1.1.
+Источник: Google Fonts (fonts.google.com), файлы сохранены без изменений для самостоятельного хостинга.
+Текст лицензии: https://openfontlicense.org
